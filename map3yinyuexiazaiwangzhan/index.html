@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>map3音乐下载网站_正版高品质MP3下载平台_无损音乐资源站</title>
+<meta name="description" content="map3音乐下载网站专注提供正版高品质MP3与无损音乐下载，覆盖流行、摇滚、古风、轻音乐等曲库，支持在线试听、歌单收藏与批量下载，为音乐爱好者打造纯净便捷的下载体验。">
+<meta name="keywords" content="map3音乐下载网站,MP3下载,无损音乐,正版音乐资源,音乐试听">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0d47b0;
+  --brand-soft:#e8f0ff;
+  --accent:#ff7a45;
+  --ink:#16213a;
+  --ink-2:#41506b;
+  --ink-3:#6b7a94;
+  --line:#dfe6f2;
+  --bg:#f5f8fe;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(22,33,58,.08);
+  --shadow-hover:0 14px 34px rgba(31,111,235,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;border-radius:0 0 8px 0;z-index:999}
+.skip:focus{left:0}
+
+/* 顶部信息条 */
+.topbar{background:linear-gradient(90deg,var(--brand-dark),var(--brand));color:#eaf1ff;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.topbar span{opacity:.92}
+
+/* 头部导航 */
+header.site{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.18rem;letter-spacing:.2px;color:var(--brand-dark)}
+.logo .mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),#4f9bff);display:grid;place-items:center;color:#fff;font-size:1.05rem;box-shadow:0 6px 14px rgba(31,111,235,.35)}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-3);letter-spacing:1.5px}
+.nav-links{display:flex;align-items:center;gap:6px}
+.nav-links a{padding:8px 12px;border-radius:9px;font-size:.94rem;color:var(--ink-2);transition:.2s;font-weight:600}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none}
+.nav-links a.active{color:var(--brand-dark);background:var(--brand-soft)}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;border-radius:11px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 500px at 80% -10%,#dbe8ff 0%,transparent 60%),linear-gradient(180deg,#ffffff,var(--bg))}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding-top:64px;padding-bottom:72px}
+.hero h1{font-size:2.42rem;line-height:1.3;letter-spacing:-.5px;margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:9px;background:rgba(255,122,69,.28);border-radius:5px;z-index:-1}
+.hero p.lead{color:var(--ink-2);font-size:1.05rem;margin-bottom:26px;max-width:34em}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:12px;font-weight:700;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:.22s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px);outline:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand-dark);outline:none}
+.hero-stats{display:flex;gap:30px;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.83rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:0 22px 50px rgba(22,33,58,.16);aspect-ratio:4/3;object-fit:cover;width:100%}
+.float-card{position:absolute;left:-18px;bottom:26px;background:#fff;border-radius:14px;padding:12px 16px;box-shadow:var(--shadow);display:flex;align-items:center;gap:10px;font-size:.84rem}
+.eq{display:flex;align-items:flex-end;gap:3px;height:22px}
+.eq i{width:4px;background:var(--brand);border-radius:2px;animation:eq 1s infinite ease-in-out}
+.eq i:nth-child(1){height:40%;animation-delay:0s}
+.eq i:nth-child(2){height:100%;animation-delay:.15s}
+.eq i:nth-child(3){height:65%;animation-delay:.3s}
+.eq i:nth-child(4){height:85%;animation-delay:.45s}
+@keyframes eq{0%,100%{transform:scaleY(.5)}50%{transform:scaleY(1)}}
+
+/* 通用区块 */
+section{padding:76px 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:720px;margin-bottom:38px}
+.sec-head .tag{display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:1.6px;color:var(--brand);background:var(--brand-soft);padding:5px 12px;border-radius:99px;margin-bottom:12px}
+.sec-head h2{font-size:1.85rem;line-height:1.35;letter-spacing:-.3px;margin-bottom:12px}
+.sec-head p{color:var(--ink-2);font-size:.98rem}
+
+/* 特性卡片 */
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:.25s}
+.feat:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c6dbff}
+.feat .ico{width:48px;height:48px;border-radius:13px;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-size:1.3rem;margin-bottom:16px;font-weight:800}
+.feat h3{font-size:1.08rem;margin-bottom:8px}
+.feat p{font-size:.9rem;color:var(--ink-2)}
+
+/* 曲库筛选 */
+.filter-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px;align-items:center}
+.chip{padding:9px 18px;border-radius:99px;border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 14px rgba(31,111,235,.3)}
+.search-box{display:flex;gap:8px;margin-left:auto;flex-wrap:wrap}
+.search-box input{padding:10px 15px;border:1px solid var(--line);border-radius:11px;font-size:.9rem;min-width:200px;background:#fff;color:var(--ink);font-family:inherit}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,235,.15)}
+.track-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.track{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s;display:flex;flex-direction:column}
+.track:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.track .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dbe8ff}
+.track .thumb img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.track:hover .thumb img{transform:scale(1.05)}
+.track .badge{position:absolute;left:12px;top:12px;background:rgba(22,33,58,.78);color:#fff;font-size:.72rem;padding:4px 10px;border-radius:99px;letter-spacing:.5px}
+.track .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.track h3{font-size:1rem}
+.track .meta{font-size:.8rem;color:var(--ink-3)}
+.track .desc{font-size:.86rem;color:var(--ink-2);flex:1}
+.track .foot{display:flex;gap:8px;margin-top:6px}
+.mini-btn{flex:1;padding:9px 0;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.84rem;font-weight:700;cursor:pointer;transition:.2s;font-family:inherit}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:#fff1ec;border-color:#ffcaa8;color:#c2470f}
+.mini-btn.saved{background:var(--brand-soft);border-color:#b9d4ff;color:var(--brand-dark)}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:40px 0;font-size:.92rem}
+
+/* 编辑精选 */
+.pick-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.pick{display:flex;gap:18px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;transition:.25s}
+.pick:hover{box-shadow:var(--shadow-hover);transform:translateY(-3px)}
+.pick img{width:110px;height:110px;border-radius:12px;object-fit:cover;flex-shrink:0}
+.pick h3{font-size:1.02rem;margin-bottom:6px}
+.pick p{font-size:.86rem;color:var(--ink-2)}
+.pick .stars{color:var(--accent);font-size:.82rem;margin-top:8px;letter-spacing:2px}
+
+/* 专题 · 长文 */
+.article-wrap{display:grid;grid-template-columns:1.6fr .9fr;gap:36px;align-items:start}
+.prose h3{font-size:1.15rem;margin:26px 0 10px;color:var(--brand-dark)}
+.prose h3:first-child{margin-top:0}
+.prose p{font-size:.94rem;color:var(--ink-2);margin-bottom:12px}
+.prose strong{color:var(--ink)}
+.aside{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;position:sticky;top:88px}
+.aside h3{font-size:1rem;margin-bottom:14px}
+.aside li{padding:10px 0;border-bottom:1px dashed var(--line);font-size:.87rem;color:var(--ink-2);display:flex;justify-content:space-between;gap:10px}
+.aside li:last-child{border-bottom:0}
+.aside li b{color:var(--brand-dark);font-size:.8rem;font-weight:700;white-space:nowrap}
+
+/* FAQ */
+.faq{max-width:820px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:13px;margin-bottom:12px;overflow:hidden;transition:.2s}
+.faq details[open]{border-color:#b9d4ff;box-shadow:0 6px 18px rgba(31,111,235,.08)}
+.faq summary{cursor:pointer;padding:16px 20px;font-weight:700;font-size:.95rem;display:flex;justify-content:space-between;gap:12px;list-style:none;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--brand);font-weight:700;transition:.2s}
+.faq details[open] summary::after{content:"–";transform:rotate(180deg)}
+.faq summary:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq .ans{padding:0 20px 18px;font-size:.9rem;color:var(--ink-2)}
+
+/* 侧栏互动区 */
+.cta-band{background:linear-gradient(120deg,var(--brand-dark),#2f86ff);color:#fff;border-radius:22px;padding:46px 40px;display:flex;justify-content:space-between;gap:26px;align-items:center;flex-wrap:wrap}
+.cta-band h2{font-size:1.6rem;margin-bottom:8px}
+.cta-band p{color:#d7e6ff;font-size:.94rem}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta-band .btn-ghost:hover{background:#fff;color:var(--brand-dark)}
+
+/* 页脚 */
+footer.site{background:#0f1b33;color:#aebbd3;padding:56px 0 26px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:32px;margin-bottom:38px}
+footer.site h4{color:#fff;font-size:.98rem;margin-bottom:14px}
+footer.site p{font-size:.86rem;line-height:1.9}
+footer.site li{font-size:.86rem;padding:6px 0}
+footer.site a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.8rem;color:#8494b1}
+.foot-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;margin-bottom:14px}
+.foot-logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#4f9bff);display:grid;place-items:center;font-size:.95rem}
+
+/* 回到顶部 & Toast */
+#toTop{position:fixed;right:20px;bottom:24px;width:48px;height:48px;border-radius:14px;border:none;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:0 10px 24px rgba(31,111,235,.4);opacity:0;pointer-events:none;transition:.25s;z-index:90}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+#toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 22px;border-radius:11px;font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:120;white-space:nowrap}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{position:fixed;inset:0;background:rgba(15,27,51,.55);display:none;place-items:center;padding:20px;z-index:200}
+.modal.show{display:grid}
+.modal-card{background:#fff;border-radius:18px;max-width:460px;width:100%;padding:30px;box-shadow:0 30px 70px rgba(0,0,0,.3);position:relative;animation:pop .22s ease}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-card h3{font-size:1.2rem;margin-bottom:10px;color:var(--brand-dark)}
+.modal-card p{font-size:.9rem;color:var(--ink-2);margin-bottom:18px}
+.modal-card textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:10px;padding:12px;font-family:inherit;font-size:.9rem;resize:vertical;color:var(--ink)}
+.modal-card textarea:focus{outline:none;border-color:var(--brand)}
+.modal-close{position:absolute;right:14px;top:10px;background:none;border:none;font-size:1.5rem;color:var(--ink-3);cursor:pointer;line-height:1}
+.modal-close:hover{color:var(--ink)}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:16px}
+
+/* 响应式 */
+@media(max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:34px;padding-top:46px;padding-bottom:56px}
+  .hero h1{font-size:2rem}
+  .feat-grid{grid-template-columns:repeat(2,1fr)}
+  .track-grid{grid-template-columns:repeat(2,1fr)}
+  .article-wrap{grid-template-columns:1fr}
+  .aside{position:static}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:10px 16px 18px;gap:4px;
+    display:none;box-shadow:0 14px 24px rgba(22,33,58,.1);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 14px;border-radius:9px}
+  .burger{display:flex}
+  .hero h1{font-size:1.72rem}
+  section{padding:54px 0}
+  .sec-head h2{font-size:1.45rem}
+  .feat-grid,.track-grid,.pick-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .cta-band{padding:32px 24px}
+  .foot-grid{grid-template-columns:1fr}
+  .topbar .wrap{justify-content:center;text-align:center}
+}
+@media(max-width:480px){
+  .hero h1{font-size:1.5rem}
+  .hero-stats{gap:18px}
+  .hero-stats b{font-size:1.25rem}
+  .float-card{left:8px;bottom:12px;font-size:.76rem;padding:9px 12px}
+  .pick{flex-direction:column}
+  .pick img{width:100%;height:150px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>正版授权 · 高码率下载 · 每日更新曲库</span>
+    <span>客服在线时间 09:00 – 22:00　|　2026 年 12 月 3 日 星期四</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="map3音乐下载网站 首页">
+      <span class="mark" aria-hidden="true">♪</span>
+      <span>map3音乐下载网站<small>MAP3 MUSIC DOWNLOAD</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#features" class="active">平台优势</a>
+      <a href="#library">曲库下载</a>
+      <a href="#picks">编辑精选</a>
+      <a href="#guide">下载指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#footer">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="sec-head" style="margin-bottom:14px"><span class="tag">MAP3 MUSIC</span></p>
+        <h1>map3音乐下载网站<br>让每一首<em>高品质音乐</em>触手可及</h1>
+        <p class="lead">作为专注数字音乐分发的 map3音乐下载网站，我们提供 320Kbps MP3 与无损格式的音乐下载服务，覆盖流行、摇滚、古风、爵士、轻音乐等多元曲库，支持在线试听、歌单收藏与批量下载，帮助听众快速找到想听的声音。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#library">进入曲库下载 →</a>
+          <a class="btn btn-ghost" href="#guide">查看下载指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12 万+</b><span>在架曲目</span></div>
+          <div><b>320K</b><span>MP3 标准码率</span></div>
+          <div><b>98.7%</b><span>下载成功率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=900&q=80" alt="map3音乐下载网站的高品质音乐试听与下载界面示意" loading="lazy">
+        <div class="float-card">
+          <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <span>正在试听《城市晨光》· 320Kbps</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 平台优势 -->
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">平台优势</span>
+        <h2>为什么选择 map3音乐下载网站</h2>
+        <p>我们从音质、版权、下载速度与使用体验四个维度打磨产品，让找歌、听歌、存歌三件事一次完成。</p>
+      </div>
+      <div class="feat-grid">
+        <article class="feat">
+          <div class="ico" aria-hidden="true">♪</div>
+          <h3>320Kbps 与无损双格式</h3>
+          <p>常规曲目提供 320Kbps MP3 下载，重点专辑同步上线 FLAC 无损版本，并标注真实码率，避免“假无损”误导用户。</p>
+        </article>
+        <article class="feat">
+          <div class="ico" aria-hidden="true">✓</div>
+          <h3>正版授权清晰可查</h3>
+          <p>每首曲目均标注版权来源与授权范围，map3音乐下载网站只收录可合法分发的资源，下载页面直接展示授权说明。</p>
+        </article>
+        <article class="feat">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>多节点加速下载</h3>
+          <p>通过分布式下载节点，热门曲目平均 3 秒内开始传输，支持断点续传，弱网环境下也能稳定完成音乐下载。</p>
+        </article>
+        <article class="feat">
+          <div class="ico" aria-hidden="true">♡</div>
+          <h3>歌单与收藏同步</h3>
+          <p>登录后可把喜欢的歌曲加入收藏夹、创建私人歌单，下载记录自动归档，方便日后重复获取同一版本。</p>
+        </article>
+        <article class="feat">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>纯净无干扰界面</h3>
+          <p>页面无弹窗、无自动播放，列表按风格、语种、年代分类，帮助用户快速定位想要下载的音乐类型。</p>
+        </article>
+        <article class="feat">
+          <div class="ico" aria-hidden="true">↻</div>
+          <h3>曲库每日更新</h3>
+          <p>新专辑上线后 24 小时内完成收录，编辑团队每周整理“新歌速递”与“经典重制”榜单，保持曲库新鲜度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 曲库下载 -->
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">曲库下载</span>
+        <h2>按风格与场景找到想下载的音乐</h2>
+        <p>支持标签筛选与关键词搜索，输入歌名、歌手或场景词即可快速过滤曲目，下载与试听入口在同一张卡片上完成。</p>
+      </div>
+      <div class="filter-bar">
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="pop">流行</button>
+        <button class="chip" data-filter="rock">摇滚</button>
+        <button class="chip" data-filter="guofeng">古风</button>
+        <button class="chip" data-filter="light">轻音乐</button>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索曲目</label>
+          <input id="searchInput" type="search" placeholder="搜索歌名 / 歌手 / 场景…" autocomplete="off">
+          <button class="btn btn-primary" id="searchBtn" type="button" style="padding:10px 18px">搜索</button>
+        </div>
+      </div>
+      <div class="track-grid" id="trackGrid">
+        <article class="track" data-cat="pop" data-text="城市晨光 林望舒 通勤 流行">
+          <div class="thumb"><span class="badge">320K MP3</span><img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=80" alt="流行歌曲《城市晨光》320K MP3 下载封面" loading="lazy"></div>
+          <div class="body">
+            <h3>城市晨光</h3>
+            <p class="meta">林望舒 · 流行 · 2026 新单</p>
+            <p class="desc">清晨通勤场景的轻快旋律，人声干净，适合作为音乐下载站入门试听曲目。</p>
+            <div class="foot">
+              <button class="mini-btn like" type="button">♡ 喜欢 <b>128</b></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="track" data-cat="rock" data-text="逆风车库 黑胶乐队 摇滚 现场">
+          <div class="thumb"><span class="badge">FLAC 无损</span><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=600&q=80" alt="摇滚乐队《逆风车库》无损音乐下载封面" loading="lazy"></div>
+          <div class="body">
+            <h3>逆风车库</h3>
+            <p class="meta">黑胶乐队 · 摇滚 · 现场版</p>
+            <p class="desc">现场录音保留真实空间感，鼓组层次清晰，是 map3音乐下载网站热门无损曲目。</p>
+            <div class="foot">
+              <button class="mini-btn like" type="button">♡ 喜欢 <b>96</b></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="track" data-cat="guofeng" data-text="雪落长安 苏绾 古风 国风">
+          <div class="thumb"><span class="badge">320K MP3</span><img src="https://images.unsplash.com/photo-1465847899084-d164df4dedc6?auto=format&fit=crop&w=600&q=80" alt="古风歌曲《雪落长安》高品质 MP3 下载封面" loading="lazy"></div>
+          <div class="body">
+            <h3>雪落长安</h3>
+            <p class="meta">苏绾 · 古风 · 国风企划</p>
+            <p class="desc">琵琶与弦乐交叠的国风叙事曲，歌词讲究，下载页附有完整词作说明。</p>
+            <div class="foot">
+              <button class="mini-btn like" type="button">♡ 喜欢 <b>203</b></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="track" data-cat="light" data-text="午后书页 静水三重奏 轻音乐 学习 专注">
+          <div class="thumb"><span class="badge">FLAC 无损</span><img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=600&q=80" alt="轻音乐《午后书页》专注学习场景无损下载封面" loading="lazy"></div>
+          <div class="body">
+            <h3>午后书页</h3>
+            <p class="meta">静水三重奏 · 轻音乐 · 学习专注</p>
+            <p class="desc">钢琴与提琴的低饱和编配，适合阅读与写作场景，支持循环播放试听。</p>
+            <div class="foot">
+              <button class="mini-btn like" type="button">♡ 喜欢 <b>154</b></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="track" data-cat="pop" data-text="海风来信 陈屿 流行 民谣">
+          <div class="thumb"><span class="badge">320K MP3</span><img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=600&q=80" alt="民谣流行歌曲《海风来信》320K 音乐下载封面" loading="lazy"></div>
+          <div class="body">
+            <h3>海风来信</h3>
+            <p class="meta">陈屿 · 流行民谣 · 旅行</p>
+            <p class="desc">木吉他为骨架的旅行主题单曲，适合自驾与露营歌单，下载即含封面信息。</p>
+            <div class="foot">
+              <button class="mini-btn like" type="button">♡ 喜欢 <b>77</b></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="track" data-cat="light" data-text="霓虹夜行 电子氛围 轻音乐 夜跑">
+          <div class="thumb"><span class="badge">320K MP3</span><img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=600&q=80" alt="电子氛围轻音乐《霓虹夜行》夜跑场景音乐下载封面" loading="lazy"></div>
+          <div class="body">
+            <h3>霓虹夜行</h3>
+            <p class="meta">电子氛围 · 轻音乐 · 夜跑</p>
+            <p class="desc">稳定的节拍与低频铺底，适合夜跑与城市骑行，map3音乐下载网站运动歌单常驻。</p>
+            <div class="foot">
+              <button class="mini-btn like" type="button">♡ 喜欢 <b>112</b></button>
+              <button class="mini-btn save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <p class="empty" id="emptyTip" hidden>没有找到匹配的曲目，试试其他关键词或切换标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 编辑精选 -->
+  <section id="picks">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">编辑精选</span>
+        <h2>本周值得下载的四张专辑</h2>
+        <p>编辑团队从近期上架的专辑中挑选出制作水准与听感俱佳的作品，均可在 map3音乐下载网站获取对应码率版本。</p>
+      </div>
+      <div class="pick-grid">
+        <article class="pick">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=300&q=80" alt="《城市晨光》专辑封面与音乐下载介绍" loading="lazy">
+          <div>
+            <h3>《城市晨光》· 林望舒</h3>
+            <p>十首都市生活切片，编曲克制，人声处理保留呼吸细节，适合在通勤路上完整听一遍。</p>
+            <p class="stars" aria-label="编辑评分四星半">★★★★☆</p>
+          </div>
+        </article>
+        <article class="pick">
+          <img src="https://images.unsplash.com/photo-1465847899084-d164df4dedc6?auto=format&fit=crop&w=300&q=80" alt="《雪落长安》古风专辑封面与无损下载介绍" loading="lazy">
+          <div>
+            <h3>《雪落长安》· 苏绾</h3>
+            <p>以长安雪景为线索的国风专辑，民乐采样与合成器融合自然，无损版本动态范围更完整。</p>
+            <p class="stars" aria-label="编辑评分四星">★★★★☆</p>
+          </div>
+        </article>
+        <article class="pick">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=300&q=80" alt="《逆风车库》摇滚现场专辑封面与下载介绍" loading="lazy">
+          <div>
+            <h3>《逆风车库》· 黑胶乐队</h3>
+            <p>现场收音的粗粝质感被完整保留，贝斯线与鼓组分离度好，值得下载 FLAC 版本细听。</p>
+            <p class="stars" aria-label="编辑评分五星">★★★★★</p>
+          </div>
+        </article>
+        <article class="pick">
+          <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=300&q=80" alt="《午后书页》轻音乐专辑封面与下载介绍" loading="lazy">
+          <div>
+            <h3>《午后书页》· 静水三重奏</h3>
+            <p>为阅读与专注场景打造的器乐专辑，音量起伏平缓，长时间循环也不易产生听觉疲劳。</p>
+            <p class="stars" aria-label="编辑评分四星半">★★★★☆</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 下载指南 -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">下载指南</span>
+        <h2>在 map3音乐下载网站完成一次下载</h2>
+        <p>从检索到落盘，完整流程只需四步，下面同时说明码率选择与文件命名规则。</p>
+      </div>
+      <div class="article-wrap">
+        <div class="prose">
+          <h3>第一步：用关键词定位曲目</h3>
+          <p>进入曲库后，可以直接在搜索框输入歌名、歌手名或使用场景词，例如“通勤”“夜跑”“专注”。map3音乐下载网站的检索支持模糊匹配，输入片段也能命中结果，筛选标签会与搜索词叠加生效。</p>
+          <h3>第二步：确认码率与格式</h3>
+          <p>每张曲目卡片的左上角标注了该曲目提供的最高格式。320Kbps MP3 体积小、兼容性好，适合手机与车载；FLAC 无损保留完整动态，适合搭配解码耳放或家庭音响。若同一曲目存在多个版本，可在详情页切换。</p>
+          <h3>第三步：试听后再下载</h3>
+          <p>我们建议先试听 30 秒片段，确认是否为想要的版本。翻唱、现场、重制版本在标题和描述中均有明确标注，避免下载到与原曲差异较大的音频。</p>
+          <h3>第四步：保存与归档</h3>
+          <p>下载完成后，文件按“歌手 - 歌名 - 码率”的规则命名，并写入封面与曲目信息。会员用户可在下载记录中查到历史文件，重复下载不再消耗额外次数。</p>
+          <h3>关于版权与使用范围</h3>
+          <p>map3音乐下载网站所有曲目均来自正式授权渠道，仅限个人欣赏使用，不得用于商业传播或二次分发。页脚提供了版权申诉入口，权利人可提交材料申请下架，我们会在两个工作日内处理。</p>
+          <h3>弱网与移动端建议</h3>
+          <p>移动网络环境下建议选择 320Kbps 版本，减少等待时间；使用 Wi-Fi 时可优先下载无损格式。所有下载链接支持断点续传，中断后重新点击即可从断点继续，不必从头开始。</p>
+        </div>
+        <aside class="aside" aria-label="下载信息速览">
+          <h3>本周下载速览</h3>
+          <ul>
+            <li><span>《雪落长安》</span><b>3,214 次</b></li>
+            <li><span>《城市晨光》</span><b>2,876 次</b></li>
+            <li><span>《逆风车库》</span><b>2,103 次</b></li>
+            <li><span>《午后书页》</span><b>1,940 次</b></li>
+            <li><span>《海风来信》</span><b>1,522 次</b></li>
+          </ul>
+          <p style="margin-top:16px;font-size:.82rem;color:var(--ink-3)">数据统计周期：2026 年 11 月 26 日至 12 月 2 日</p>
+          <button class="btn btn-primary" type="button" id="shareBtn" style="width:100%;justify-content:center;margin-top:16px">分享本站入口</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2>关于音乐下载的高频疑问</h2>
+        <p>整理用户在 map3音乐下载网站最常提出的问题，点击标题即可展开查看答案。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>320Kbps MP3 与无损格式差别大吗？</summary>
+          <div class="ans">在普通手机外放或入门耳机上，两者差异不明显；使用解码耳放、监听耳机或家庭音响时，无损格式的细节与空间感更完整。日常通勤建议选择 320Kbps MP3，室内聆听可选无损。</div>
+        </details>
+        <details>
+          <summary>下载后的音乐可以用于短视频配乐吗？</summary>
+          <div class="ans">站内下载仅授权个人欣赏。若需用于短视频、直播、广告等公开传播场景，请通过页脚的联系方式提交商用申请，我们会协助对接版权方并说明可用的授权方案。</div>
+        </details>
+        <details>
+          <summary>为什么部分曲目只有试听没有下载按钮？</summary>
+          <div class="ans">个别曲目因版权方要求暂不开放下载，页面会显示“仅试听”标识。此类曲目仍可加入收藏与歌单，待授权开放后会通过站内消息提醒。</div>
+        </details>
+        <details>
+          <summary>下载中断或文件损坏怎么处理？</summary>
+          <div class="ans">下载链接支持断点续传，重新点击即可继续。若文件已损坏，可在下载记录中删除后重新获取，同一曲目在 24 小时内重复下载不额外计数。</div>
+        </details>
+        <details>
+          <summary>如何反馈曲目信息错误或申请下架？</summary>
+          <div class="ans">每首曲目页均设有“反馈”入口，可提交错误信息或版权材料。map3音乐下载网站承诺在两个工作日内完成核查，确认后立即修正或下架。</div>
+        </details>
+        <details>
+          <summary>收藏和歌单会跨设备同步吗？</summary>
+          <div class="ans">登录同一账号后，收藏、歌单与下载记录会实时同步到手机、平板和电脑端，无需手动导入导出。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅每周新歌速递</h2>
+          <p>留下邮箱，每周五收到 map3音乐下载网站的新上架无损专辑与主题歌单推荐。</p>
+        </div>
+        <button class="btn btn-ghost" type="button" id="subBtn">立即订阅</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site" id="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="mark" aria-hidden="true">♪</span>map3音乐下载网站</div>
+        <p>专注正版高品质 MP3 与无损音乐分发，为听众提供稳定、清晰、可追溯的音乐下载服务。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#features">平台优势</a></li>
+          <li><a href="#library">曲库下载</a></li>
+          <li><a href="#picks">编辑精选</a></li>
+          <li><a href="#guide">下载指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">码率说明</a></li>
+          <li><a href="#footer" id="reportLink">版权申诉</a></li>
+          <li><a href="#footer" id="submitLink">投稿入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：service@map3music.example</li>
+          <li>客服时间：09:00 – 22:00</li>
+          <li>办公地址：杭州市滨江区数字音乐产业园 B 座</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 map3音乐下载网站 · 保留所有权利</span>
+      <span>本站曲目均来自授权渠道，仅限个人欣赏使用</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">版权申诉</h3>
+    <p id="modalDesc">请简要描述曲目名称、权利归属与申诉诉求，我们会尽快核实处理。</p>
+    <textarea id="modalText" placeholder="填写申诉内容…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="modalSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "map3音乐下载网站",
+  "url": "https://www.map3music.example/",
+  "description": "map3音乐下载网站提供正版高品质MP3与无损音乐下载，支持在线试听、歌单收藏与批量下载。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "map3音乐下载网站",
+    "email": "service@map3music.example",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "杭州",
+      "addressRegion": "浙江",
+      "addressCountry": "CN"
+    }
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.map3music.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航 */
+  var burger=document.getElementById('burger');
+  var navLinks=document.getElementById('navLinks');
+  burger.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    burger.classList.toggle('open',open);
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navLinks.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 曲库筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var tracks=Array.prototype.slice.call(document.querySelectorAll('.track'));
+  var searchInput=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    tracks.forEach(function(t){
+      var catOk=currentCat==='all'||t.getAttribute('data-cat')===currentCat;
+      var text=(t.getAttribute('data-text')+' '+t.textContent).toLowerCase();
+      var qOk=!q||text.indexOf(q)>-1;
+      var show=catOk&&qOk;
+      t.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    emptyTip.hidden=shown>0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');
+      currentCat=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    var q=searchInput.value.trim();
+    showToast(q?('已筛选包含“'+q+'”的曲目'):'已显示全部曲目');
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+
+  /* 点赞 & 收藏 */
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.mini-btn.like');
+    if(likeBtn){
+      var b=likeBtn.querySelector('b');
+      var n=parseInt(b.textContent,10)||0;
+      var liked=likeBtn.classList.toggle('liked');
+      likeBtn.querySelector('span')&&0;
+      b.textContent=liked?n+1:Math.max(n-1,0);
+      likeBtn.firstChild.textContent=liked?'♥ 已喜欢 ':'♡ 喜欢 ';
+      showToast(liked?'已加入喜欢的曲目':'已取消喜欢');
+      return;
+    }
+    var saveBtn=e.target.closest('.mini-btn.save');
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入收藏夹':'已取消收藏');
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，去分享给朋友吧');
+      }).catch(function(){
+        showToast('分享链接：'+url);
+      });
+    }else{
+      showToast('分享链接：'+url);
+    }
+  });
+
+  /* 订阅 */
+  document.getElementById('subBtn').addEventListener('click',function(){
+    showToast('订阅成功，每周五为你推送新歌速递');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 弹窗 */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalDesc=document.getElementById('modalDesc');
+  var modalText=document.getElementById('modalText');
+  var lastFocus=null;
+
+  function openModal(title,desc,placeholder){
+    modalTitle.textContent=title;
+    modalDesc.textContent=desc;
+    modalText.value='';
+    modalText.placeholder=placeholder;
+    lastFocus=document.activeElement;
+    modal.classList.add('show');
+    modalText.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    if(lastFocus&&lastFocus.focus)lastFocus.focus();
+  }
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  document.getElementById('modalCancel').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('show'))closeModal();});
+  document.getElementById('modalSubmit').addEventListener('click',function(){
+    var v=modalText.value.trim();
+    if(!v){modalText.focus();showToast('请先填写内容再提交');return;}
+    closeModal();
+    showToast('提交成功，我们将在两个工作日内处理');
+  });
+  document.getElementById('reportLink').addEventListener('click',function(e){
+    e.preventDefault();
+    openModal('版权申诉','请简要描述曲目名称、权利归属与申诉诉求，我们会尽快核实处理。','填写申诉内容…');
+  });
+  document.getElementById('submitLink').addEventListener('click',function(e){
+    e.preventDefault();
+    openModal('投稿入口','欢迎推荐优质曲目或原创作品，留下曲名、作者与授权说明即可。','填写推荐或投稿内容…');
+  });
+
+  /* 导航高亮 */
+  var sections=['features','library','picks','guide','faq'];
+  var navA=document.querySelectorAll('.nav-links a');
+  var spy=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        navA.forEach(function(a){
+          a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+        });
+      }
+    });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(id){
+    var el=document.getElementById(id);
+    if(el)spy.observe(el);
+  });
+})();
+</script>
+</body>
+</html>
