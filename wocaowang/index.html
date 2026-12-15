@@ -1,0 +1,1000 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>握草网官网_握草网官方入口_握草网内容与资讯</title>
+<meta name="description" content="握草网官网是握草网的官方入口与品牌主页，集中呈现握草网资讯榜单、专题策划、内容规范与社区公约，助你了解握草网官方信息与平台动态。">
+<meta name="keywords" content="握草网,握草网官网,握草网官方入口,握草网资讯">
+<meta name="theme-color" content="#0f4c81">
+<link rel="canonical" href="https://www.wocaowang.example/">
+<meta property="og:title" content="握草网官网_握草网官方入口_握草网内容与资讯">
+<meta property="og:description" content="握草网官网是握草网的官方入口与品牌主页，集中呈现握草网资讯榜单、专题策划、内容规范与社区公约。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "握草网官网",
+  "alternateName": "握草网",
+  "url": "https://www.wocaowang.example/",
+  "description": "握草网官网，握草网官方入口与内容资讯聚合主页。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.wocaowang.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f4c81;
+  --brand-2:#1c7ed6;
+  --brand-3:#63b3ed;
+  --accent:#f76707;
+  --ink:#15202b;
+  --ink-2:#3b4a5a;
+  --ink-3:#68788a;
+  --line:#dfe7ef;
+  --bg:#f4f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(15,76,129,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.4px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--brand-3);
+  outline-offset:2px;
+  border-radius:6px;
+}
+::selection{background:var(--brand-3);color:#06263f;}
+.container{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:64px;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;letter-spacing:.02em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(15,76,129,.28);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;cursor:pointer;color:var(--brand);
+  font-size:1.2rem;line-height:1;
+}
+.site-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;
+}
+.site-nav a{
+  display:block;padding:.5rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-weight:600;font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a.active{background:rgba(28,126,214,.10);color:var(--brand);}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .35rem .25rem .9rem;
+}
+.search-box input{
+  border:0;outline:0;background:transparent;width:170px;
+  font-size:.92rem;color:var(--ink);font-family:inherit;
+}
+.search-box button{
+  border:0;border-radius:999px;padding:.4rem .85rem;cursor:pointer;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.88rem;font-family:inherit;
+  transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-2);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 82% -10%,rgba(99,179,237,.45),transparent 60%),
+    linear-gradient(160deg,#0b3c69 0%,#0f4c81 48%,#12659f 100%);
+  color:#eaf4ff;
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(3rem,7vw,5.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 -1px 0;height:80px;
+  background:linear-gradient(to top,rgba(244,248,252,.95),transparent);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  position:relative;z-index:2;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,3rem);
+  line-height:1.25;margin:0 0 1rem;letter-spacing:-.01em;color:#fff;
+}
+.hero h1 span{color:#9ed0ff;}
+.hero p.lead{
+  font-size:clamp(1rem,1.4vw,1.12rem);color:#cfe6fb;margin:0 0 1.6rem;max-width:46ch;
+}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.7rem;}
+.hero-tags span{
+  font-size:.82rem;padding:.3rem .78rem;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#dcefff;
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(247,103,7,.32);}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;box-shadow:0 12px 26px rgba(247,103,7,.42);}
+.btn-ghost{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.32);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.2rem;backdrop-filter:blur(8px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;}
+.hero-card .cap{
+  display:flex;justify-content:space-between;align-items:center;
+  margin-top:.9rem;font-size:.86rem;color:#d6ebff;
+}
+.badge{
+  display:inline-block;padding:.15rem .6rem;border-radius:999px;
+  background:rgba(247,103,7,.22);color:#ffd8b8;font-weight:700;font-size:.78rem;
+}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:-2.6rem;position:relative;z-index:5;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:clamp(1.3rem,2.2vw,1.75rem);color:var(--brand);letter-spacing:-.02em;}
+.stat span{font-size:.85rem;color:var(--ink-3);}
+
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0;}
+.section-head{margin-bottom:1.6rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem;letter-spacing:-.01em;
+}
+.section-head p{margin:0;color:var(--ink-2);max-width:62ch;}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;
+  font-weight:600;font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* cards */
+.card-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(15,76,129,.16);border-color:#c9dcf0;}
+.card img{aspect-ratio:16/9;object-fit:cover;}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body .tagline{font-size:.76rem;font-weight:800;color:var(--accent);letter-spacing:.08em;}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.5;}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1;}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;
+  font-size:.82rem;color:var(--ink-3);padding-top:.6rem;border-top:1px dashed var(--line);
+}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.22rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);
+  font-family:inherit;font-weight:700;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn[aria-pressed="true"]{background:#fff3e6;border-color:var(--accent);color:#d9480f;}
+
+.empty-hint{
+  padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);
+  background:#fff;color:var(--ink-3);font-size:.92rem;display:none;
+}
+.empty-hint.show{display:block;}
+
+/* about + feature */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.split img{border-radius:20px;box-shadow:var(--shadow);}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.85rem;}
+.feature-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1rem;display:flex;gap:.8rem;align-items:flex-start;
+  font-size:.94rem;color:var(--ink-2);
+}
+.feature-list li strong{color:var(--ink);display:block;font-size:.97rem;}
+.feature-list .dot{
+  flex:0 0 26px;height:26px;border-radius:8px;display:grid;place-items:center;
+  background:rgba(28,126,214,.12);color:var(--brand);font-weight:900;font-size:.85rem;
+}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;}
+.timeline::before{
+  content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand-3),var(--brand));
+  border-radius:2px;
+}
+.tl-item{position:relative;padding:0 0 1.4rem .8rem;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.42rem;top:.5rem;width:12px;height:12px;
+  border-radius:50%;background:#fff;border:3px solid var(--brand-2);
+}
+.tl-item h3{margin:0 0 .25rem;font-size:1rem;}
+.tl-item time{font-size:.8rem;color:var(--brand-2);font-weight:700;}
+.tl-item p{margin:.3rem 0 0;font-size:.92rem;color:var(--ink-2);}
+
+/* faq */
+.faq{display:grid;gap:.7rem;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1.05rem;transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:var(--brand-3);box-shadow:0 8px 22px rgba(15,76,129,.10);}
+.faq summary{
+  cursor:pointer;font-weight:700;font-size:.97rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{
+  content:"＋";color:var(--brand-2);font-weight:900;flex:0 0 auto;transition:transform .2s;
+}
+.faq details[open] summary::after{content:"－";}
+.faq p{margin:.7rem 0 0;font-size:.92rem;color:var(--ink-2);}
+
+/* subscribe band */
+.band{
+  background:linear-gradient(120deg,#0b3c69,#12659f 70%,#1c7ed6);
+  color:#eaf4ff;border-radius:22px;padding:clamp(1.6rem,3.6vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.7rem);color:#fff;}
+.band p{margin:0;color:#c9e3f9;font-size:.95rem;}
+.subscribe{display:flex;gap:.5rem;flex-wrap:wrap;}
+.subscribe input{
+  flex:1 1 200px;min-width:0;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.12);color:#fff;border-radius:999px;
+  padding:.72rem 1.1rem;font-family:inherit;font-size:.93rem;
+}
+.subscribe input::placeholder{color:#a8cbe8;}
+.subscribe button{
+  border:0;border-radius:999px;padding:.72rem 1.5rem;cursor:pointer;
+  background:var(--accent);color:#fff;font-weight:800;font-family:inherit;font-size:.93rem;
+  transition:transform .18s,box-shadow .18s;
+}
+.subscribe button:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(247,103,7,.4);}
+
+/* footer */
+.site-footer{
+  background:#0a2f52;color:#b9d5ee;margin-top:2.4rem;
+  padding:2.4rem 0 1.4rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{margin:0 0 .8rem;color:#fff;font-size:.95rem;letter-spacing:.04em;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#b9d5ee;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer p{font-size:.88rem;color:#9cc0de;margin:.2rem 0 0;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+  font-size:.84rem;color:#8fb4d4;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#15202b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(15,76,129,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(10,47,82,.6);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-backdrop.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;
+  padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem;}
+.modal p{font-size:.92rem;color:var(--ink-2);margin:0 0 1rem;}
+.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;
+  padding:.65rem .9rem;font-family:inherit;font-size:.92rem;margin-bottom:1rem;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;}
+.modal-actions button{
+  border-radius:999px;padding:.55rem 1.15rem;font-family:inherit;
+  font-weight:700;font-size:.9rem;cursor:pointer;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);
+}
+.modal-actions .ok{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .stats{grid-template-columns:repeat(2,1fr);margin-top:-1.8rem;}
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+  .band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(15,76,129,.12);
+    display:none;padding:.6rem 1.2rem 1rem;
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:.1rem;}
+  .site-nav a{padding:.7rem .6rem;border-radius:10px;}
+  .search-box{margin-left:.4rem;}
+  .search-box input{width:100%;min-width:0;}
+  .header-inner{flex-wrap:wrap;padding:.5rem 0;gap:.5rem;}
+  .card-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;gap:.7rem;}
+  .footer-grid{grid-template-columns:1fr;gap:1.2rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="握草网官网首页">
+      <span class="mark" aria-hidden="true">握</span>
+      <span>握草网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#topics">资讯专题</a></li>
+        <li><a href="#about">关于握草网</a></li>
+        <li><a href="#timeline">平台动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索握草网专题…" aria-label="输入关键词搜索">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">握草网官网：<span>让好内容被认真看见</span></h1>
+        <p class="lead">握草网官网是握草网的官方信息发布地。这里汇集平台公告、原创专题、社区公约与内容榜单，帮助每一位关注握草网的朋友快速找到权威、稳定、可核对的官方信息。</p>
+        <div class="hero-tags">
+          <span>官方公告</span>
+          <span>原创专题</span>
+          <span>社区公约</span>
+          <span>内容榜单</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#topics">查看握草网专题</a>
+          <a class="btn btn-ghost" href="#about">了解握草网</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://picsum.photos/id/1043/800/500" width="800" height="500" alt="握草网官网首页专题视觉：清晨的城市天际线与内容创作者的工作桌面" loading="lazy" decoding="async">
+        <div class="cap">
+          <span>握草网 · 本周主推专题</span>
+          <span class="badge">官方出品</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats" aria-label="握草网数据概览">
+      <div class="stat"><b>3200+</b><span>握草网原创专题</span></div>
+      <div class="stat"><b>18 万</b><span>月度活跃读者</span></div>
+      <div class="stat"><b>96 小时</b><span>内容审核平均时效</span></div>
+      <div class="stat"><b>98.6%</b><span>平台服务可用率</span></div>
+    </div>
+  </div>
+
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Topics</span>
+        <h2 id="topicsTitle">握草网精选专题</h2>
+        <p>握草网的内容团队每周挑选值得深读的主题，用编辑视角整理脉络、核对来源，让读者在有限时间里获得清晰判断。下面这些专题均可通过站内搜索快速定位。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="专题标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="city" aria-pressed="false">城市生活</button>
+        <button class="chip" data-filter="tech" aria-pressed="false">数字工具</button>
+        <button class="chip" data-filter="creative" aria-pressed="false">创作表达</button>
+        <button class="chip" data-filter="opinion" aria-pressed="false">观点观察</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="city" data-title="握草网城市观察 步行街区的夜间活力">
+          <img src="https://picsum.photos/id/1031/800/450" width="800" height="450" alt="握草网城市生活专题配图：夜晚灯光明亮的步行街区与行人" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tagline">城市生活</span>
+            <h3>握草网城市观察：步行街区的夜间活力</h3>
+            <p>从照明设计、街区业态到慢行系统，握草网编辑部走访了六条不同气质的街区，记录它们如何把夜晚变成城市的第二张名片。</p>
+            <div class="card-foot">
+              <span>2026-11-28</span>
+              <button class="like-btn" type="button" data-likes="126" aria-pressed="false">♥ <span>126</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tech" data-title="握草网数字工具 效率清单的取舍">
+          <img src="https://picsum.photos/id/1011/800/450" width="800" height="450" alt="握草网数字工具专题配图：桌面上的笔记本电脑与笔记簿，呈现整理效率清单的场景" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tagline">数字工具</span>
+            <h3>握草网数字工具：效率清单的取舍之道</h3>
+            <p>工具越多，效率未必越高。握草网用三个月时间做了一次减法实验，整理出真正被高频使用的九件数字工具与它们的分工边界。</p>
+            <div class="card-foot">
+              <span>2026-11-24</span>
+              <button class="like-btn" type="button" data-likes="208" aria-pressed="false">♥ <span>208</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="creative" data-title="握草网创作表达 从草稿到定稿">
+          <img src="https://picsum.photos/id/1067/800/450" width="800" height="450" alt="握草网创作表达专题配图：摊开的草稿本与贴满便签的墙，记录写作从草稿到定稿的过程" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tagline">创作表达</span>
+            <h3>握草网创作表达：从草稿到定稿的七次修改</h3>
+            <p>一篇三千字的长文，究竟要经历几轮打磨？握草网公开了一位专栏作者的修改轨迹，把删减、重组与重写的过程完整呈现出来。</p>
+            <div class="card-foot">
+              <span>2026-11-19</span>
+              <button class="like-btn" type="button" data-likes="174" aria-pressed="false">♥ <span>174</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="opinion" data-title="握草网观点观察 信息过载时代的选择权">
+          <img src="https://picsum.photos/id/180/800/450" width="800" height="450" alt="握草网观点观察专题配图：书桌上的报纸与咖啡杯，象征信息筛选与阅读选择" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tagline">观点观察</span>
+            <h3>握草网观点观察：信息过载时代的选择权</h3>
+            <p>推荐算法决定了我们看见什么，但看见之后如何判断，仍然是每个人自己的功课。握草网从阅读习惯出发，讨论选择的主动权。</p>
+            <div class="card-foot">
+              <span>2026-11-15</span>
+              <button class="like-btn" type="button" data-likes="97" aria-pressed="false">♥ <span>97</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-title="握草网城市观察 老菜市场的改造样本">
+          <img src="https://picsum.photos/id/431/800/450" width="800" height="450" alt="握草网城市生活专题配图：整洁明亮的老菜市场通道与摊位" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tagline">城市生活</span>
+            <h3>握草网城市观察：老菜市场的改造样本</h3>
+            <p>保留烟火气的同时改善排水、通风与动线，是三座城市共同面对的课题。握草网记录了改造前后的真实对比与摊主的反馈。</p>
+            <div class="card-foot">
+              <span>2026-11-09</span>
+              <button class="like-btn" type="button" data-likes="143" aria-pressed="false">♥ <span>143</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tech" data-title="握草网数字工具 云端协作的边界">
+          <img src="https://picsum.photos/id/0/800/450" width="800" height="450" alt="握草网数字工具专题配图：多人围坐讨论云端协作方案的会议场景" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tagline">数字工具</span>
+            <h3>握草网数字工具：云端协作的边界在哪里</h3>
+            <p>文档、表格、看板各有擅长，也各有盲区。握草网结合真实团队案例，说明什么时候该换工具，什么时候该换流程。</p>
+            <div class="card-foot">
+              <span>2026-11-04</span>
+              <button class="like-btn" type="button" data-likes="161" aria-pressed="false">♥ <span>161</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的握草网专题，换个关键词试试，或点击“全部”查看所有内容。</p>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container split">
+      <div>
+        <div class="section-head" style="margin-bottom:1rem">
+          <span class="eyebrow">About</span>
+          <h2 id="aboutTitle">握草网是一个怎样的内容平台</h2>
+          <p>握草网官网承载平台最核心的公开信息：我们做什么、坚持什么、怎样审核内容，以及如何与读者和创作者一起把事情做好。</p>
+        </div>
+        <p>握草网起步于内容聚合与原创写作的结合，如今已形成以专题策划为主线、以事实核对与来源标注为基础的内容体系。握草网官网的每一则公告都会同步更新到站内，避免信息在传播过程中失真。</p>
+        <ul class="feature-list">
+          <li><span class="dot">1</span><div><strong>来源可查</strong>握草网所有专题均标注信息来源与采集方式，涉及数据的部分提供可验证的出处说明。</div></li>
+          <li><span class="dot">2</span><div><strong>审核可追</strong>内容上线前经过三审机制，握草网对违规内容的处理结果会以公告形式公开。</div></li>
+          <li><span class="dot">3</span><div><strong>更新可见</strong>握草网对长期专题设置版本记录，读者可以查看同一篇文章在不同时间的修订内容。</div></li>
+          <li><span class="dot">4</span><div><strong>反馈可答</strong>握草网官网提供读者反馈入口，重要问题在七个工作日内给出明确答复。</div></li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://picsum.photos/id/1074/800/700" width="800" height="700" alt="握草网编辑部工作场景：白墙上的内容规划板与正在讨论的编辑人员" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2 id="timelineTitle">握草网平台动态与公告</h2>
+        <p>握草网官网会在这里持续记录平台的重要变化。以下条目按时间倒序排列，具体规则细节以站内公告正文为准。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>握草网内容版本记录功能上线</h3>
+          <p>握草网对超过五千字的深度专题启用版本记录，读者可在文章底部查看修订摘要与更新时间，方便核对长期跟踪主题的变化。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-20">2026 年 11 月 20 日</time>
+          <h3>握草网社区公约 2026 修订版发布</h3>
+          <p>修订版进一步明确了评论区引用他人观点的标注要求，并补充了关于图片使用授权说明的填写规范，相关条款已在握草网官网全文公开。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-08">2026 年 11 月 8 日</time>
+          <h3>握草网检索能力升级，支持标签组合查询</h3>
+          <p>站内搜索现在可以同时匹配专题标题、标签与摘要字段，握草网官网首页的搜索框同步更新，移动端响应速度提升约四成。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-26">2026 年 10 月 26 日</time>
+          <h3>握草网创作者投稿通道开放</h3>
+          <p>握草网官网新增投稿入口说明，创作者可提交选题提纲与样稿，编辑部在收到后三个工作日内给出是否进入排期的反馈。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-12">2026 年 10 月 12 日</time>
+          <h3>握草网无障碍阅读模式上线</h3>
+          <p>握草网为全部专题页面补充了语义化标签与焦点样式，支持键盘完整浏览，并针对对比度做了统一校调。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="rulesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2 id="rulesTitle">握草网社区公约与使用提示</h2>
+        <p>好的内容环境需要共同维护。握草网官网把最常被问到的规则要点集中列出，帮助新老读者快速了解边界。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <img src="https://picsum.photos/id/1050/800/450" width="800" height="450" alt="握草网社区公约配图：一双手在键盘上认真输入的近景" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tagline">评论规范</span>
+            <h3>讨论请针对内容本身</h3>
+            <p>握草网鼓励有理有据的讨论。对不同观点的反驳应当围绕事实与逻辑展开，人身攻击、地域歧视与无关广告将被折叠处理。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/id/1025/800/450" width="800" height="450" alt="握草网版权说明配图：印有版权符号的书籍与相机，表现内容引用与授权" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tagline">版权说明</span>
+            <h3>引用请标注清晰来源</h3>
+            <p>转载握草网原创专题需保留署名与原文链接。读者在评论区引用他人图文时，也应注明出处，尊重原作者与拍摄者的劳动成果。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/id/1070/800/450" width="800" height="450" alt="握草网内容安全配图：桌面上的放大镜与文件夹，象征核查与审核" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="tagline">审核机制</span>
+            <h3>三类内容不做推荐</h3>
+            <p>缺乏事实依据的推测、带有诱导性的营销信息、以及未经核实的突发传闻，不会被握草网纳入推荐位，也无法出现在专题榜单中。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">握草网官网常见问题</h2>
+        <p>以下是读者与创作者关于握草网官网咨询最多的几个问题，点击可展开查看完整答复。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>如何确认自己访问的是握草网官网，而不是仿冒站点？</summary>
+          <p>握草网官网的域名固定为 wocaowang.example，页面底部会展示统一的版权信息与备案说明。握草网不会通过私信索要账号密码，也不会要求读者向个人账户转账。凡遇到要求提供验证码或提前付款的页面，请立即停止操作并通过官网反馈入口告知。</p>
+        </details>
+        <details>
+          <summary>握草网的内容多久更新一次？</summary>
+          <p>握草网保持每周两到三篇深度专题的更新节奏，平台公告与规则调整则随时发布。遇到重要节点，握草网官网会推出集中策划的内容合辑，并同步在首页专题区置顶展示，方便快速查阅。</p>
+        </details>
+        <details>
+          <summary>我可以在握草网投稿吗？需要准备什么材料？</summary>
+          <p>可以。握草网长期开放选题投稿，创作者只需准备三百字左右的选题说明、文章大纲以及近三个月内的代表作品。投稿不收取任何费用，审稿结果会在三个工作日内通过站内消息反馈，未进入排期的稿件可自行处理。</p>
+        </details>
+        <details>
+          <summary>握草网的专题内容如何保证信息准确？</summary>
+          <p>握草网设有专门的核对流程：编辑提交初稿后，由另一位编辑对数据、时间、人名与机构名称逐项复核；涉及行业数据的部分，需提供原始报告名称与发布年份。读者若发现错误，可通过页面反馈功能提交，握草网会在核实后更新正文并追加修订说明。</p>
+        </details>
+        <details>
+          <summary>移动端阅读握草网官网有哪些便捷操作？</summary>
+          <p>握草网的移动端页面支持导航折叠、专题标签筛选与关键词搜索。阅读过程中可随时点击右下角按钮回到页面顶部；长按文字可以复制段落，页面底部同时提供分享入口，方便把单篇专题转发给朋友。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="bandTitle">
+    <div class="container">
+      <div class="band">
+        <div>
+          <h2 id="bandTitle">订阅握草网周报，不错过每周精选</h2>
+          <p>每周一发送一封邮件，包含当周握草网原创专题、平台公告要点与读者评论精选。订阅后可随时退订，我们不会向任何第三方共享你的邮箱。</p>
+        </div>
+        <form class="subscribe" id="subscribeForm">
+          <input type="email" id="subEmail" placeholder="请输入常用邮箱" aria-label="订阅邮箱" required>
+          <button type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="color:#fff;margin-bottom:.7rem">
+          <span class="mark" aria-hidden="true">握</span>
+          <span>握草网</span>
+        </div>
+        <p>握草网官网是握草网的官方信息发布与内容聚合站点，持续输出可核对、可追溯的原创专题，与读者一起保持清晰判断。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#topics">握草网精选专题</a></li>
+          <li><a href="#about">关于握草网</a></li>
+          <li><a href="#timeline">平台动态公告</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#topics" data-toast="握草网搜索结果已按专题标签整理">专题标签检索</a></li>
+          <li><a href="#faq">投稿与审稿说明</a></li>
+          <li><a href="#faq">版权与转载须知</a></li>
+          <li><a href="#top" data-toast="已复制握草网官网链接">复制官网链接</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="#faq">编辑部邮箱：hi@wocaowang.example</a></li>
+          <li><a href="#faq">合作咨询：biz@wocaowang.example</a></li>
+          <li><a href="#faq" id="reportLink">内容举报与反馈</a></li>
+          <li><a href="#faq" id="authorLink">编辑团队介绍</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 握草网官网 wocaowang.example 保留所有权利</span>
+      <span>内容更新至 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">内容举报与反馈</h3>
+    <p>请说明你希望握草网编辑部核查的问题，我们会记录并跟进处理。</p>
+    <input type="text" id="modalInput" placeholder="例如：某篇专题的数据来源需要核对">
+    <div class="modal-actions">
+      <button type="button" id="modalCancel">取消</button>
+      <button type="button" class="ok" id="modalOk">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  if(navToggle && siteNav){
+    navToggle.addEventListener('click', function(){
+      var open = siteNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    siteNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 2400);
+  }
+
+  /* ---------- 标签筛选 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyHint = document.getElementById('emptyHint');
+
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    if(emptyHint){
+      emptyHint.classList.toggle('show', visible === 0);
+    }
+    return visible;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var cat = chip.getAttribute('data-filter');
+      var n = applyFilter(cat);
+      showToast('握草网已筛选出 ' + n + ' 篇相关专题');
+    });
+  });
+
+  /* ---------- 搜索过滤 ---------- */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+
+  function runSearch(q){
+    q = (q || '').trim().toLowerCase();
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-filter') === 'all' ? 'true' : 'false'); });
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = (card.getAttribute('data-title') || '') + ' ' + (card.textContent || '');
+      var match = !q || text.toLowerCase().indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    if(emptyHint){
+      emptyHint.classList.toggle('show', visible === 0);
+      emptyHint.textContent = visible === 0
+        ? '握草网暂未找到与“' + q + '”匹配的专题，可尝试“城市”“数字工具”“创作”“观点”等关键词。'
+        : '';
+    }
+    if(q){
+      showToast(visible > 0 ? ('握草网找到 ' + visible + ' 篇匹配专题') : '暂无匹配结果，请换个关键词');
+    }
+    return visible;
+  }
+
+  if(searchForm){
+    searchForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var q = searchInput ? searchInput.value.trim() : '';
+      runSearch(q);
+      var grid = document.getElementById('cardGrid');
+      if(grid && q && runSearch(q) > 0){
+        grid.scrollIntoView({behavior:'smooth', block:'start'});
+      }
+    });
+  }
+  if(searchInput){
+    searchInput.addEventListener('input', function(){
+      runSearch(searchInput.value);
+    });
+  }
+
+  /* ---------- 点赞 ---------- */
+  Array.prototype.slice.call(document.querySelectorAll('.like-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var span = btn.querySelector('span');
+      var next = pressed ? base : base + 1;
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.setAttribute('data-likes', next);
+      if(span) span.textContent = next;
+      showToast(pressed ? '已取消点赞' : '感谢点赞，握草网已记录你的支持');
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  if(toTop){
+    window.addEventListener('scroll', function(){
+      toTop.classList.toggle('show', window.scrollY > 420);
+    }, {passive:true});
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* ---------- 订阅 ---------- */
+  var subscribeForm = document.getElementById('subscribeForm');
+  if(subscribeForm){
+    subscribeForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var email = document.getElementById('subEmail');
+      var v = email ? email.value.trim() : '';
+      if(!v || v.indexOf('@') === -1){
+        showToast('请输入有效的邮箱地址');
+        return;
+      }
+      showToast('订阅成功，握草网周报将发送至 ' + v);
+      subscribeForm.reset();
+    });
+  }
+
+  /* ---------- 底部快捷操作：复制链接 / 举报 / 编辑团队 ---------- */
+  Array.prototype.slice.call(document.querySelectorAll('[data-toast]')).forEach(function(el){
+    el.addEventListener('click', function(e){
+      e.preventDefault();
+      var msg = el.getAttribute('data-toast');
+      if(msg.indexOf('复制') !== -1 && navigator.clipboard && location.href){
+        navigator.clipboard.writeText(location.href).then(function(){
+          showToast('握草网官网链接已复制到剪贴板');
+        }).catch(function(){
+          showToast(msg);
+        });
+      } else {
+        showToast(msg);
+      }
+    });
+  });
+
+  var modal = document.getElementById('modal');
+  var modalInput = document.getElementById('modalInput');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalOk = document.getElementById('modalOk');
+  var modalCancel = document.getElementById('modalCancel');
+  var reportLink = document.getElementById('reportLink');
+  var authorLink = document.getElementById('authorLink');
+
+  function openModal(title, placeholder){
+    if(!modal) return;
+    if(modalTitle && title) modalTitle.textContent = title;
+    if(modalInput && placeholder) modalInput.placeholder = placeholder;
+    modal.classList.add('show');
+    if(modalInput){ modalInput.value = ''; modalInput.focus(); }
+  }
+  function closeModal(){
+    if(modal) modal.classList.remove('show');
+  }
+
+  if(reportLink){
+    reportLink.addEventListener('click', function(e){
+      e.preventDefault();
+      openModal('内容举报与反馈', '例如：某篇专题的数据来源需要核对');
+    });
+  }
+  if(authorLink){
+    authorLink.addEventListener('click', function(e){
+      e.preventDefault();
+      openModal('握草网编辑团队介绍', '可留言你关心的编辑方向');
+    });
+  }
+  if(modalOk){
+    modalOk.addEventListener('click', function(){
+      var v = modalInput ? modalInput.value.trim() : '';
+      closeModal();
+      showToast(v ? '握草网已收到你的反馈，将尽快核查' : '已提交反馈，握草网将继续跟进');
+    });
+  }
+  if(modalCancel) modalCancel.addEventListener('click', closeModal);
+  if(modal){
+    modal.addEventListener('click', function(e){
+      if(e.target === modal) closeModal();
+    });
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if(sections.length){
+    window.addEventListener('scroll', function(){
+      var pos = window.scrollY + 120;
+      var current = sections[0];
+      sections.forEach(function(sec){
+        if(sec.offsetTop <= pos) current = sec;
+      });
+      navLinks.forEach(function(a){
+        a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+      });
+    }, {passive:true});
+  }
+})();
+</script>
+
+</body>
+  </html>
